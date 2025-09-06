@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', poppins, sans-serif;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+
+:root {
+    --clr-default: #3498db;
+    --clr-gradient: linear-gradient(120deg, #4e69b1, #15122a);
+}
+
+.container {
+    
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--clr-gradient);
+    padding: 0 15px;
+
+    .TriboTech-page {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        max-width: 1000px;
+        width: 100%;
+        padding-top: 2em;
+        
+        .text {
+            /* display: flex; */
+            color: whitesmoke;
+            /* margin-bottom: 90px; */
+
+            h1 {
+                font-size: 4rem;
+                margin-bottom: 10px;
+            }
+
+            .logo{
+                display: flex;
+            }
+
+
+        }
+
+
+        img{
+            height: 100px;
+            padding-bottom: 20px;
+            /* padding: .5em; */
+
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            width: 100%;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2),
+                0 8px 16px rgba(0, 0, 0, 0.2);
+
+
+            hr {
+                border: none;
+                height: 1px;
+                background: #ccc;
+                margin: 20px 0;
+            }
+
+            .create-account {
+                margin-top: 25px;
+                text-align: center;
+                margin-bottom: 20px;
+
+                a {
+                    padding: 15px 20px;
+                    background: #43b72a;
+                    border-radius: 6px;
+                    color: #fff;
+                    font-size: 1.063rem;
+                    font-weight: 600;
+                }
+
+                a:hover {
+                    background: #3ba626;
+                }
+            }
+
+            input {
+                height: 55px;
+                width: 100%;
+                padding: 0 15px;
+                border: 1px solid #ccc;
+                border-radius: 6px;
+                font-size: 1rem;
+                margin-bottom: 15px;
+
+                &:focus {
+                    outline: none;
+                    border-color: var(--clr-default);
+                    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.3);
+                }
+            }
+        }
+
+    }
+}
+
+::placeholder {
+    color: #777;
+    font-size: 1.063rem;
+}
+
+.login-link {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+
+    .forgot-password {
+        color: #1877f2;
+        font-size: 0.875rem;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+
+
+    .login-btn {
+        /* display: inline-block; */
+        text-decoration: none;
+        outline: none;
+        border: none;
+        background: var(--clr-default);
+        color: #fff;
+        padding: 15px 0;
+        border-radius: 6px;
+        font-size: 1.125rem;
+        font-weight: 600;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: background 0.3s ease;
+        cursor: pointer;
+
+        &:hover {
+            background: #2980b9;
+        }
+    }
+}
+
+
+
+@media (max-width: 900px) {
+    .TriboTech-page {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+
+        .text {
+            margin-bottom: 30px;
+
+        }
+    }
+}
+
+@media (max-width: 460px) {
+    .TriboTech-page {
+        h1 {
+            font-size: 3.5rem;
+        }
+
+        p {
+            font-size: 1.3rem;
+        }
+
+        form{
+            padding: 15px;
+        }
+    }
+}
